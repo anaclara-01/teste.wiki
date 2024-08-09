@@ -1,0 +1,2 @@
+ Segundo dados da (INE), Instituto Nacional de Estatística, demonstram que a taxa de Desemprego em Cabo Verde situou-se em 10,3% em 2023. Trata-se de uma diminuição de 6,8% comparativamente em ano de 2022. Acredito que em Cabo Verde, não tenha muita oportunidades de emprego, ainda mais em questões dos jovens, saindo de ensino médio, querendo um trabalho.
+ Conforme os dados apresentados, é perceptível, que na cidade de Cabo Verde, Minas Gerais, possui uma grande taxa de desemprego, por falta de mais comércios, e oportunidades de emprego.
